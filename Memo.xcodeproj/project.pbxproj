@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F20569DC2E43489B00C0BB29 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = F20569DB2E43489000C0BB29 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		F20569BF2E4319D200C0BB29 /* Memo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Memo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F20569DB2E43489000C0BB29 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +50,7 @@
 		F20569B62E4319D200C0BB29 = {
 			isa = PBXGroup;
 			children = (
+				F20569DB2E43489000C0BB29 /* README.md */,
 				F20569C12E4319D200C0BB29 /* Memo */,
 				F20569C02E4319D200C0BB29 /* Products */,
 			);
@@ -122,6 +128,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F20569DC2E43489B00C0BB29 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
